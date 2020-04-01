@@ -1,1 +1,3 @@
 Fiorela Marra
+Week 1 & 2
+I looked online for name suggestions and Blirona and I came up with the name as a mixture of both my idea and her idea. I also participated in the group discussion over the project topic suggestions, and shared my arguments pro the dental clinic idea. I thought it is something that hasn't been paid attention to in our market. It is also a service provider that covers all our requirements for the app that we are planning to build. Through it we can really facilitate their work in the clinic. 
