@@ -1,3 +1,13 @@
-Fiorela Marra
-Week 1 & 2
-I looked online for name suggestions and Blirona and I came up with the name as a mixture of both my idea and her idea. I also participated in the group discussion over the project topic suggestions, and shared my arguments pro the dental clinic idea. I thought it is something that hasn't been paid attention to in our market. It is also a service provider that covers all our requirements for the app that we are planning to build. Through it we can really facilitate their work in the clinic. 
+Week 1 - March 25, 2020
+I looked online for name suggestions and Blirona and I came up with the name as a mixture of both my idea and her idea. I also participated in the group discussion over the project topic suggestions, and shared my arguments pro the dental clinic idea. I thought it is something that hasn't been paid attention to in our market. It is also a service provider that covers all our requirements for the app that we are planning to build. Through it we can really facilitate their work in the clinic. I chose my role in the group according to my personal skills and knowledge. 
+
+Week 2 - April 1, 2020
+I checked some websites of dental clinics so as to see what they actually have and needs to be improved. 
+https://dentalcliniciglol.com/
+https://kissdent.com/chi-siamo/
+https://www.albaniadent.com/home
+
+Week 3 - April 8, 2020
+I made a research on JavaScript and its features. I checked how would it help us in our project and how we can make use of it. We studied the basics of it, so I was revising what we did last year. As it is a mixture of functional programming and object-oriented programming, it enables several features that can help us. It is also a client side scripting language, so we can have it to interact with the user and make webpages more dynamic. 
+https://data-flair.training/blogs/features-of-javascript/
+https://www.guru99.com/php-vs-javascript.html
