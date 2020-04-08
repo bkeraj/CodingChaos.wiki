@@ -10,8 +10,3 @@ During the second week we used to get known with gitHub page and we discussed ab
 **Week 1(March 25, 2020)**
 In the first week we created the group and chose the team captain. We discussed and shared different ideas for the business that we are going to choose. Finally we came out with the idea of a dental clinic which I was pro and it is a service provider that covers all our requirements that we are using about the app that we are planning to build.
 
-
-
-
-
-and came to a conclusion about a Dental Clinic MS.bout the business that we are going to use for the project  
