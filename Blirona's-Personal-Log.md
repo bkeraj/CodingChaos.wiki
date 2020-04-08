@@ -1,4 +1,8 @@
--FIRST MEETING: 
-During the first 2 weeks of the project process I took care of gathering the group member in regular meetings. During the meetings Fiorela and I came up with the team name and discussed about the project topic. Xhoana came up with the dental clinic idea, which I totally supported among the other ones. I created the github project page and initialized the necessary tools ready to be used. Made sure everyone had a personal log page on wiki and that the meeting reports were done.
+-FIRST WEEK 25.03.2020: 
+During the first  week of the project process I took care of gathering the group member in regular meetings. During the meetings Fiorela and I came up with the team name and discussed about the project topic. Xhoana came up with the dental clinic idea, which I totally supported among the other ones. I created the github project page and initialized the necessary tools ready to be used. 
 
--SECOND MEETING:
+-SECOND WEEK 01.04.2020:
+In the second week we tried to familiarize with the github page. I made sure everyone had a personal log page on wiki and that the meeting reports were done. After a long discussion about the roles for each member everyone had his job and specific contribution he had to give in this project. Of course these roles can be flexible according to the work demand of the project. In collaboration with the other group members I dealt with the tasks allocation and the performance level achieved. 
+ 
+-THIRD WEEK 08.04.2020:
+As our project idea consists about developing a dental clinic management system, it was necessary to check for the systems already created. I did a research as this was my task, with the purpose to find any problem or any necessity for further development of that system. The feature that needed more attention was the inventory part of the clinic's system. Also using the examples helped us to somehow be orientated but always we must build our system based on the way the client we are serving this system works. The system must be in conformity with the way our client's clinic functions and the other system can not be suitable. To have a more clear view in this field we will contact with the client and specify the requirement to have a clear vision on the work that will follow on the next steps.
