@@ -6,7 +6,7 @@ The first two weeks we were responsible to create the group. We chose the group 
 During the second week I was responsible to have the role as recorder of the second meeting were had the job of separating the roles where I was given the role of system analyst and also the tester at the end of project to test that the project meets the client requirements. During this week all members are responsible to search information for platform and technologies we are going to use to build the application
 
 ## Week 3
--Discussed and suggested technologies that we can use for our application.
--Divide main technologies for which each of us should make a research, and I was assigned Ajax.
--Made research about Ajax from which I found that was broadly used for web development and is a technique for creating better, faster and smarter web application with the use of XML, HTML, CSS, JavaScript.
+*  Discussed and suggested technologies that we can use for our application.
+*  Divide main technologies for which each of us should make a research, and I was assigned Ajax.
+*  Made research about Ajax from which I found that was broadly used for web development and is a technique for creating better, faster and smarter web application with the use of XML, HTML, CSS, JavaScript.
 Provides: Auto-Reload Page, secured connection and is open source.
