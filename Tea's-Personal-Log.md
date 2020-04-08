@@ -2,7 +2,7 @@
 
 **Week 3(April 8,2020)**
 In the third week we divide main technologies for which each of us should make a research, and I made a research on SQL.
-It stands for 'Structured Query Language' and SQL lets us access and manipulate databases. Last year we studied about fundamentals of it and i will use some useful functionalities from database highlighting . SQL statements are used to perform tasks such as update data on a database, or retrieve data from a database.
+It stands for 'Structured Query Language' and SQL lets us access and manipulate databases. Last year we studied about fundamentals of it and i will use some useful functionalities from database highlighting . SQL statements are used to perform tasks such as update data on a database, or retrieve data from a database. https://intellipaat.com/blog/tutorial/sql-tutorial/sql-features/
 
 **Week 2(April 1,2020)**
 During the second week we used to get known with gitHub page and we discussed about the roles for each member and everyone had his job with specific contribution he had to give in this project. I was responsible about the role as editor and I checked some websites of dental clinics to have an idea.
