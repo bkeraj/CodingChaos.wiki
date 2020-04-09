@@ -1,4 +1,12 @@
-1.-02-04-2020 * First Meeting- The group gathered to discuss the beginning of our work,firstly we gave some raw ideas on what pro-blem to choose,so what the project will be.
+08-04-2020 * This meeting was about the work until now regarding the tasks assigned last week.
+* Tried to reach contact with the dental clinic, and took some information about the arrangement of dentists, the idea of client profiles and some duties.
+* Searched on youtube, stack overflow about the logical connection of the information on database.
+* Searched information on Xampp and MySql since these we have some basic information about them from previous courses.
+* Assigned to have further knowledge on database and servers, and deepen the information about the arrangement in a dental clinic, and explore examples.
+
+
+
+01-04-2020 * The group gathered to discuss the beginning of our work,firstly we gave some raw ideas on what pro-blem to choose,so what the project will be.
 
 Between ideas, the Dental Clinic MS was the one we were all in unison, because somehow it was something we had encountered in our everyday life and also seemed challenging.
 
