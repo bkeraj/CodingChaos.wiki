@@ -1,3 +1,9 @@
+15-04-2020 * Had terrible problems with the network connection.
+* Was able to watch some tutorials already downloaded regarding MySql and in relation with PHP
+* Gave opinion on the sketch design of some pages
+* Focused on the constraints between users, their privileges and scope.
+* The above was set as my duty for this week.
+
 08-04-2020 * This meeting was about the work until now regarding the tasks assigned last week.
 * Tried to reach contact with the dental clinic, and took some information about the arrangement of dentists, the idea of client profiles and some duties.
 * Searched on youtube, stack overflow about the logical connection of the information on database.
