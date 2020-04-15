@@ -13,4 +13,4 @@ https://data-flair.training/blogs/features-of-javascript/
 https://www.guru99.com/php-vs-javascript.html
 
 Week 4 - April 15, 2020
-During this week I was working with the Requirements Specification Document. I was responsible for "Purpose and Scope of this Specification" section. Also worked on the assumptions, constraints and dependencies of our software. I also checked for some platforms that would help us build our software like Android Studio, Appery.io etc.
+During this week I was working with the Requirements Specification Document. I was responsible for "Purpose and Scope of this Specification" section. Also worked on the assumptions, constraints and dependencies of our software. I also checked for some platforms that would help us build our software like Android Studio, Appery.io etc. As a group we started sketching the software. 
