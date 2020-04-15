@@ -11,3 +11,6 @@ Week 3 - April 8, 2020
 I made a research on JavaScript and its features. I checked how would it help us in our project and how we can make use of it. We studied the basics of it, so I was revising what we did last year. As it is a mixture of functional programming and object-oriented programming, it enables several features that can help us. It is also a client side scripting language, so we can have it to interact with the user and make webpages more dynamic. 
 https://data-flair.training/blogs/features-of-javascript/
 https://www.guru99.com/php-vs-javascript.html
+
+Week 4 - April 15, 2020
+During this week I was working with the Requirements Specification Document. I was responsible for "Purpose and Scope of this Specification" section. Also worked on the assumptions, constraints and dependencies of our software. I also checked for some platforms that would help us build our software like Android Studio, Appery.io etc.
