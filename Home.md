@@ -3,6 +3,7 @@ Welcome to the Project wiki!
 **Week 3(April 8,2020)**
 1. Discussed about the model software to be used.
 2. Researched on similar existing software applications.
+
 3.Researched on frontend and backend tenchnologies to be used and
 decided on php, MySql, JavaScript, html and css,
 
