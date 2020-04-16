@@ -22,7 +22,7 @@ decided on php, MySql, JavaScript, html and css.
 **Week 1(March 25,2020)**
 1. We held the first meeting on Microsoft team video call.
 2. Shared different project ideas and selected the software for a dental clinic.
-3. We chose to name our group: __CodongChaos__
+3. We chose to name our group: __CodingChaos__
 4. Divided the roles of each member in project.
 5. Stated the mission and objectives we aim to accomplish. 
 
