@@ -1,4 +1,4 @@
-**Week 4(April 15, 2020)** This week I suggested some sketches 
+**Week 4(April 15, 2020)** This week I suggested some sketches and we discussed about the information that is provided by the client so to be able to define the requirements. 
 
 **Week 3(April 8,2020)**
 In the third week we divide main technologies for which each of us should make a research, and I made a research on SQL.
