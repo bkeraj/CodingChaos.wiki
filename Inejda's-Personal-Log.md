@@ -1,5 +1,8 @@
+**Week 5 (22 April, 2020)**
+This week I have worked on the first draft, Requirements Specification.
+
 **Week 4 (15 April, 2020)**
-This week I contacted the owner of the dental clinic and took some information about the dental clinic that we will need in our project.
+This week I contacted the owner of the dental clinic and took some information about the dental clinic that we will need in our project and we also discussed over the sketches of the project.
 
 **Week 3 (8 April, 2020)**
 On the third week, we discussed about the platforms and technologies that we thought were more useful, helpful and appropriate for us to use. I stated that Cascading Style Sheets (CSS), is the most suitable language for design. We have studied CSS earlier in our subjects, so I had to make some revision. I made a research on CSS and its features and how it would be useful to us for our project. With CSS we can style the text font properties, change dimensions, style backgrounds by changing the image & color, utilize links through text decoration, make adjustments to different elements like margin, width, icon position, float, padding, etc. Animations and CSS transitions are omnipresent nowadays as they can also be seen in several major websites as well as applications, that's why learning and using them is essential.
