@@ -1,5 +1,11 @@
 ** Xhoana Hajdari**
 
+## Week 4(April 22,2020)
+* Worked on second part sections of Requirement Document.
+* I completed the Usability of our software application section of the document.
+* Also worked on Portability specification of our application.
+* I stated some of functional requirements that our software should provide based on their priority.
+
 ## Week 4(April 15,2020)
 * Discussed about customer requirements.
 * I completed the product context section of the Requirement Document.
