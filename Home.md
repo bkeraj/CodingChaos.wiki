@@ -3,8 +3,11 @@ Welcome to the Project wiki!
 **Week 5(April 22,2020)**
 
 1.Discussed about the requirements specification.
+
 2.Assembled the contribution of all members that worked on the first draft.
+
 3.Discussed about the completeness and the accuracy of the work in the group.
+
 4.Decided to fulfill the document into two steps like the functional requirement & non-functional requirement.
 
 **Week 4(April 15,2020)**
