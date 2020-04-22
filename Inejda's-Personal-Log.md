@@ -1,5 +1,6 @@
 **Week 5 (22 April, 2020)**
 This week I have worked on the first draft, Requirements Specification.
+I worked on functional requirements and also I was assigned to work on System Interface/Integration and External Requirements.
 
 **Week 4 (15 April, 2020)**
 This week I contacted the owner of the dental clinic and took some information about the dental clinic that we will need in our project and we also discussed over the sketches of the project.
