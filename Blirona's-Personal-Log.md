@@ -1,16 +1,16 @@
-FIFTH WEEK 22.04.2020:
+**FIFTH WEEK 22.04.2020:**
 This week we had to complete the Requirement Specification Document. during the first step of filling the functional requirements I collaborated with each member to synchronize our work as everyone was dealing with the same section, and also I wrote the functional requirements regarding the admin user and the main systems page.
 During the second step where everyone had a specific section pf the non-functional requirements I had to fill the Data management and the user interface section. I described the main features of the interface how where were accessed and used and their function for each systems module. Also I analyzed the how data was organized in the systems database and the flow of the data which provides the interaction and function of the systems database and the user who operates according to his competencies. At the end I edited the finished document to stick and put everything in the right order.
 
-FOURTH WEEK 15.04.2020:
+**FOURTH WEEK 15.04.2020:**
 At this point of the project we are dealing with the requirements specifications. We discussed about the information provided by the client, to be able to define the requirements. In the document I took care for the project overview and user characteristics. Also gave the idea of the system E-DENT. To have a better view of the way system will be build I drew some simple sketches of the major pages. 
 
-THIRD WEEK 08.04.2020:
+**THIRD WEEK 08.04.2020:**
 As our project idea consists about developing a dental clinic management system, it was necessary to check for the systems already created. I did a research as this was my task, with the purpose to find any problem or any necessity for further development of that system. The feature that needed more attention was the inventory part of the clinic's system. Also using the examples helped us to somehow be orientated but always we must build our system based on the way the client we are serving this system works. The system must be in conformity with the way our client's clinic functions and the other system can not be suitable. To have a more clear view in this field we will contact with the client and specify the requirement to have a clear vision on the work that will follow on the next steps.
 
--SECOND WEEK 01.04.2020:
+**SECOND WEEK 01.04.2020:**
 In the second week we tried to familiarize with the github page. I made sure everyone had a personal log page on wiki and that the meeting reports were done. After a long discussion about the roles for each member everyone had his job and specific contribution he had to give in this project. Of course these roles can be flexible according to the work demand of the project. In collaboration with the other group members I dealt with the tasks allocation and the performance level achieved. 
  
--FIRST WEEK 25.03.2020: 
+**FIRST WEEK 25.03.2020:** 
 During the first  week of the project process I took care of gathering the group member in regular meetings. During the meetings Fiorela and I came up with the team name and discussed about the project topic. Xhoana came up with the dental clinic idea, which I totally supported among the other ones. I created the github project page and initialized the necessary tools ready to be used. 
 
