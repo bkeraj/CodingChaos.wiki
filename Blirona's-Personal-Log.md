@@ -1,4 +1,4 @@
-FIFTH WEEK 25.04.2020:
+FIFTH WEEK 22.04.2020:
 This week we had to complete the Requirement Specification Document. during the first step of filling the functional requirements I collaborated with each member to synchronize our work as everyone was dealing with the same section, and also I wrote the functional requirements regarding the admin user and the main systems page.
 During the second step where everyone had a specific section pf the non-functional requirements I had to fill the Data management and the user interface section. I described the main features of the interface how where were accessed and used and their function for each systems module. Also I analyzed the how data was organized in the systems database and the flow of the data which provides the interaction and function of the systems database and the user who operates according to his competencies. At the end I edited the finished document to stick and put everything in the right order.
 
