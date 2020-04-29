@@ -1,4 +1,4 @@
-**WEEK 6 - 29.04.2020** 
+**WEEK 6 - 29.04.2020:** 
 This week's tasks were about the user scenarios and the finalization of sketches. I took part on the group discussion about the job division and the way we would organize the work to synchronize with each other to finish the scenarios for each user. I did the scenarios related to admin according to the sketches and the functional requirements.
 I also assisted on the admin sketches as new changes and specification may occur during the process. Made sure everyone fulfilled his task and took care to hand in an organized document of requirements after I ordered the pieces done by every member. 
 
