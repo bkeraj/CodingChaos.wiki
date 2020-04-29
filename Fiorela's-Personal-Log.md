@@ -1,22 +1,22 @@
-Week 1 - March 25, 2020
-I looked online for name suggestions and Blirona and I came up with the name as a mixture of both my idea and her idea. I also participated in the group discussion over the project topic suggestions, and shared my arguments pro the dental clinic idea. I thought it is something that hasn't been paid attention to in our market. It is also a service provider that covers all our requirements for the app that we are planning to build. Through it we can really facilitate their work in the clinic. I chose my role in the group according to my personal skills and knowledge. 
+**Week 6 - April 29, 2020**
+I finished working on all sketches for each page of the application. Described in details what each page will include and how they will be connected to each other. We also worked together on user cases and scenarios. 
 
-Week 2 - April 1, 2020
+**Week 5 - April 22, 2020**
+During this week I was working with the rest of the Requirements Specification Document. I worked with some of the Functional and non-Functional Requirements. 
+
+**Week 4 - April 15, 2020**
+During this week I was working with the Requirements Specification Document. I was responsible for "Purpose and Scope of this Specification" section. Also worked on the assumptions, constraints and dependencies of our software. I also checked for some platforms that would help us build our software like Android Studio, Appery.io etc. As a group we started sketching the software. 
+
+**Week 3 - April 8, 2020**
+I made a research on JavaScript and its features. I checked how would it help us in our project and how we can make use of it. We studied the basics of it, so I was revising what we did last year. As it is a mixture of functional programming and object-oriented programming, it enables several features that can help us. It is also a client side scripting language, so we can have it to interact with the user and make webpages more dynamic. 
+https://data-flair.training/blogs/features-of-javascript/
+https://www.guru99.com/php-vs-javascript.html
+
+**Week 2 - April 1, 2020**
 I checked some websites of dental clinics so as to see what they actually have and needs to be improved. 
 https://dentalcliniciglol.com/
 https://kissdent.com/chi-siamo/
 https://www.albaniadent.com/home
 
-Week 3 - April 8, 2020
-I made a research on JavaScript and its features. I checked how would it help us in our project and how we can make use of it. We studied the basics of it, so I was revising what we did last year. As it is a mixture of functional programming and object-oriented programming, it enables several features that can help us. It is also a client side scripting language, so we can have it to interact with the user and make webpages more dynamic. 
-https://data-flair.training/blogs/features-of-javascript/
-https://www.guru99.com/php-vs-javascript.html
-
-Week 4 - April 15, 2020
-During this week I was working with the Requirements Specification Document. I was responsible for "Purpose and Scope of this Specification" section. Also worked on the assumptions, constraints and dependencies of our software. I also checked for some platforms that would help us build our software like Android Studio, Appery.io etc. As a group we started sketching the software. 
-
-Week 5- April 22, 2020
-During this week I was working with the rest of the Requirements Specification Document. I worked with some of the Functional and non-Functional Requirements. 
-
-Week 6- April 29, 2020
-I finished working on all sketches for each page of the application. Described in details what each page will include and how they will be connected to each other. We also worked together on user cases and scenarios. 
+**Week 1 - March 25, 2020**
+I looked online for name suggestions and Blirona and I came up with the name as a mixture of both my idea and her idea. I also participated in the group discussion over the project topic suggestions, and shared my arguments pro the dental clinic idea. I thought it is something that hasn't been paid attention to in our market. It is also a service provider that covers all our requirements for the app that we are planning to build. Through it we can really facilitate their work in the clinic. I chose my role in the group according to my personal skills and knowledge. 
