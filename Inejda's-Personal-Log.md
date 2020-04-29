@@ -1,5 +1,5 @@
 **Week 6 (29 April, 2020)**
-This week I have worked on the User Scenarios, specifically on the Dentist Scenarios, as I was assigned. Dentist Scenarios are based on the sketches and the requirements.
+This week I have worked on the User Scenarios, specifically on the Dentist Scenarios, as I was assigned. Dentist Scenarios are based on the sketches and the functional requirements.
 
 **Week 5 (22 April, 2020)**
 This week I have worked on the first draft, Requirements Specification.
