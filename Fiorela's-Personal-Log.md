@@ -17,3 +17,6 @@ During this week I was working with the Requirements Specification Document. I w
 
 Week 5- April 22, 2020
 During this week I was working with the rest of the Requirements Specification Document. I worked with some of the Functional and non-Functional Requirements. 
+
+Week 6- April 29, 2020
+I finished working on all sketches for each page of the application. Described in details what each page will include and how they will be connected to each other. We also worked together on user cases and scenarios. 
