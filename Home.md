@@ -1,14 +1,18 @@
 Welcome to the Project wiki!
 
+
+**Week 6(April 29,2020)**
+1. Discussed about second part of the document requirements specification.
+2. Gave different ideas about sketches that will represent our application interface.
+3. Each member completed the scenarios of a specific user of our system as assigned during the meeting.
+4. Draw and uploaded sketches in github.
+5. Checked the job of each member and corrected any improper specification.
+
 **Week 5(April 22,2020)**
-
-1.Discussed about the requirements specification.
-
-2.Assembled the contribution of all members that worked on the first draft.
-
-3.Discussed about the completeness and the accuracy of the work in the group.
-
-4.Decided to fulfill the document into two steps like the functional requirement & non-functional requirement.
+1. Discussed about the requirements specification.
+2. Assembled the contribution of all members that worked on the first draft.
+3. Discussed about the completeness and the accuracy of the work in the group.
+4. Decided to fulfill the document into two steps like the functional requirement & non-functional requirement.
 
 **Week 4(April 15,2020)**
 1. Contacted and discussed about customer requirements.
@@ -20,7 +24,7 @@ Welcome to the Project wiki!
 **Week 3(April 8,2020)**
 1. Discussed about the model software to be used.
 2. Researched on similar existing software applications.
-3.Researched on frontend and backend technologies to be used and
+3. Researched on frontend and backend technologies to be used and
 decided on php, MySql, JavaScript, html and css.
 
 **Week 2(April 1,2020)**
