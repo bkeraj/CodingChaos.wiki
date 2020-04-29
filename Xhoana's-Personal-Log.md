@@ -1,6 +1,6 @@
 ** Xhoana Hajdari**
 
-## Week 5(April 22,2020)
+## Week 6(April 29,2020)
 * Worked on second part of the Requirement Specification Document: User Scenarios.
 * I completed the Receptionist scenarios based on sketches and functional requirements of this user.
 * I Recorded and edited the meeting report and the weekly wiki on github.
