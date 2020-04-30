@@ -1,3 +1,9 @@
+29-04-2020
+* This week I was assigned to complete the user Scenarios for the Economist user
+* After discussing with Fiorela with regard to sketches did all the user scenarios of the Economist user
+* Gave an opinion about the inventory, regarding the immediate subtraction from the inventory depot of the used material from the dentists profile and having an alert "floor" amount of material which would give notification "Low on Inventory", but after communicating with the Dental Clinic Owner in her opinion it was added work to the dentist.
+* Gave my opinions about the sketches, suggested some small changes.
+* Assigned to have o complete understanding of the job of the group until now for the newt meeting on Monday.
 22-04-2020
 * Gave my contribution on the functional requirements section by adding a part of them and reviewing the other.
 * Completed the Organizational Requirements under Non-Functional ones.
