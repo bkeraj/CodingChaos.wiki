@@ -1,5 +1,5 @@
 **Week 7 - April 29, 2020**
-My focus of this week was working on diagrams that will facilitate our work in building our software. 
+My focus of this week was working on diagrams that will facilitate our work in building our software. I prepared activity diagrams for each user based on the user cases that my team mates prepared. 
 
 
 **Week 6 - April 29, 2020**
