@@ -1,3 +1,7 @@
+**Week 7 - April 29, 2020**
+My focus of this week was working on diagrams that will facilitate our work in building our software. 
+
+
 **Week 6 - April 29, 2020**
 I finished working on all sketches for each page of the application. Described in details what each page will include and how they will be connected to each other. We also worked together on user cases and scenarios. 
 
