@@ -1,5 +1,10 @@
 ** Xhoana Hajdari**
 
+## Week 7(May 5,2020)
+* I worked on use cases based on scenarios we prepared during the previous week.
+* I worked on Receptionist use cases.
+* Prepared diagrams for use cases.
+
 ## Week 6(April 29,2020)
 * Worked on second part of the Requirement Specification Document: User Scenarios.
 * I completed the Receptionist scenarios based on sketches and functional requirements of this user.
