@@ -1,6 +1,11 @@
 Welcome to the Project wiki!
 
-
+**Week 7(May 5,2020)**
+1. Worked on use cases for each user and general uses cases of the system too.
+2. Each member completed the use cases of a specific user of our system as assigned during the meeting.
+3. Discussed and suggested idea on creation of diagrams.
+4. Created diagrams of our system using drawio program.
+ 
 **Week 6(April 29,2020)**
 1. Discussed about second part of the document requirements specification.
 2. Gave different ideas about sketches that will represent our application interface.
