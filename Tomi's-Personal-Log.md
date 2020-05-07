@@ -1,9 +1,13 @@
+06-05-2020
+* This week I did the representation on tabular from of the use cases regarding the Economist.
+* I did also the related use case diagram of the economist.  
+
 29-04-2020
 * This week I was assigned to complete the user Scenarios for the Economist user
 * After discussing with Fiorela with regard to sketches did all the user scenarios of the Economist user
 * Gave an opinion about the inventory, regarding the immediate subtraction from the inventory depot of the used material from the dentists profile and having an alert "floor" amount of material which would give notification "Low on Inventory", but after communicating with the Dental Clinic Owner in her opinion it was added work to the dentist.
 * Gave my opinions about the sketches, suggested some small changes.
-* Assigned to have o complete understanding of the job of the group until now for the newt meeting on Monday.
+* Assigned to have o complete understanding of the job of the group until now for the new meeting on Monday.
 
 
 22-04-2020
