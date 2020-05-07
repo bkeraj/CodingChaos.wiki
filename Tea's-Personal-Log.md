@@ -1,4 +1,4 @@
-**Week 7 (May 6, 2020)** During this week I have worked on use cases extended and diagrams related to user Patient as I was assigned.
+**Week 7 (May 6, 2020)** This week I have worked on use cases extended and diagrams related to user Patient as I was assigned.
 
 **Week 6 (April 29, 2020)** During this week I was working on User Scenarios. I did the scenarios related to patient depending to the sketches and the functional requirements.
 
