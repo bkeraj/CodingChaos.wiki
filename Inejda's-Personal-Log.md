@@ -1,3 +1,6 @@
+**Week 7 (6 May, 2020)**
+This week I have worked on the extended user scenarios and diagrams, specifically user Dentist as I was assigned.
+
 **Week 6 (29 April, 2020)**
 This week I have worked on the User Scenarios, specifically on the Dentist Scenarios, as I was assigned. Dentist Scenarios are based on the sketches and the functional requirements.
 
