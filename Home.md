@@ -1,6 +1,12 @@
 Welcome to the Project wiki!
 
 **Week 7(May 5,2020)**
+1. We worked on behavioural diagrams of the project.
+2. We created the activity and state diagrams.
+3. We also prepared the sequence and collaboration diagrams.
+4. We made the necessary modifications on the use case diagrams.
+
+**Week 7(May 5,2020)**
 1. Worked on use cases for each user and general uses cases of the system too.
 2. Each member completed the use cases of a specific user of our system as assigned during the meeting.
 3. Discussed and suggested idea on creation of diagrams.
