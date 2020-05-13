@@ -3,6 +3,7 @@
 ## Week 8(May 13,2020)
 * I prepared some of sequence diagrams.
 * I also draw some of collaboration diagrams.
+* I and Blirona created the diagrams basing on two books of the course.
 * I and Blirona made the necessary modification of use cases prepared during the previous week.
 
 ## Week 7(May 5,2020)
