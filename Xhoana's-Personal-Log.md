@@ -1,5 +1,10 @@
 ** Xhoana Hajdari**
 
+## Week 8(May 13,2020)
+* I prepared some of sequence diagrams.
+* I also draw some of collaboration diagrams.
+* I and Blirona made the necessary modification of use cases prepared during the previous week.
+
 ## Week 7(May 5,2020)
 * I worked on use cases based on scenarios we prepared during the previous week.
 * I worked on Receptionist use cases.
