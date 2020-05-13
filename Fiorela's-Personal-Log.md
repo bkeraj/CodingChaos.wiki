@@ -1,3 +1,6 @@
+**Week 8 - May 13, 2020**
+we had a meeting where we divided the new tasks. I was responsible again of the activity diagrams. I had to improve lots of things in them in order to make them properly designed according to our software requirements.I checked websites online to understand them better and to build them correctly.
+
 **Week 7 - May 6, 2020**
 My focus of this week was working on diagrams that will facilitate our work in building our software. I prepared activity diagrams for each user based on the user cases that my team mates prepared. 
 
