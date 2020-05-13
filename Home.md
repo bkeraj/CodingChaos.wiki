@@ -1,6 +1,6 @@
 Welcome to the Project wiki!
 
-**Week 7(May 5,2020)**
+**Week 8(May 13,2020)**
 1. We worked on behavioural diagrams of the project.
 2. We created the activity and state diagrams.
 3. We also prepared the sequence and collaboration diagrams.
