@@ -1,3 +1,6 @@
+**Week 8 (13 May, 2020)**
+This week I have worked on the state chart diagrams as I was assigned, specifically on the Admin and Dentist users.
+
 **Week 7 (6 May, 2020)**
 This week I have worked on the extended use cases and diagrams, specifically user Dentist as I was assigned.
 
