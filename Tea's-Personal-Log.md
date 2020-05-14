@@ -1,3 +1,5 @@
+**Week 8 (May 13, 2020)** During this week I was working on the state chart diagrams as I was assigned, specifically on the Patient and Receptionist users.
+
 **Week 7 (May 6, 2020)** This week I have worked on use cases extended and diagrams related to user Patient as I was assigned.
 
 **Week 6 (April 29, 2020)** During this week I was working on User Scenarios. I did the scenarios related to patient depending to the sketches and the functional requirements.
