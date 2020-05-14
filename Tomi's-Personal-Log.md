@@ -1,3 +1,6 @@
+13-05-2020
+* Did the economists state diagram.
+
 06-05-2020
 * This week I did the representation on tabular from of the use cases regarding the Economist.
 * I did also the related use case diagram of the economist.  
