@@ -1,5 +1,10 @@
 ** Xhoana Hajdari**
 
+## Week 9(May 20,2020)
+* I and Blirona worked together on data flow diagrams.
+* We also created the ER Diagram of our system together.
+* I draw the data flow diagrams using draw.io program and uploaded them on github.
+
 ## Week 8(May 13,2020)
 * I prepared some of sequence diagrams.
 * I also draw some of collaboration diagrams.
