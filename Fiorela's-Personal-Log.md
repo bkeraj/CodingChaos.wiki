@@ -1,5 +1,8 @@
+**Week  - May 20, 2020**
+As every week we had our meeting where we decided on what we would be doing this week. I finished with Activity diagrams and worked on Component and Deployment diagrams. I searched and decided on what technology we would use in our Webapp. I found materializeCss and Datatable.net and QGIS Geocoding Plugins which as an open source will make our work easier.
+
 **Week 8 - May 13, 2020**
-we had a meeting where we divided the new tasks. I was responsible again of the activity diagrams. I had to improve lots of things in them in order to make them properly designed according to our software requirements.I checked websites online to understand them better and to build them correctly.
+We had a meeting where we divided the new tasks. I was responsible again of the activity diagrams. I had to improve lots of things in them in order to make them properly designed according to our software requirements.I checked websites online to understand them better and to build them correctly.
 
 **Week 7 - May 6, 2020**
 My focus of this week was working on diagrams that will facilitate our work in building our software. I prepared activity diagrams for each user based on the user cases that my team mates prepared. 
