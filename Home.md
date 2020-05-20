@@ -1,4 +1,9 @@
 Welcome to the Project wiki!
+**Week 9(May 20,2020)**
+1. We worked on ERD and DFD.
+2. We rechecked Activity and State diagrams.
+3. We worked on Component and Deployment diagrams.
+4. Rechecked and corrected our overall work. 
 
 **Week 8(May 13,2020)**
 1. We worked on behavioural diagrams of the project.
