@@ -1,3 +1,6 @@
+**WEEK 9 - 20.05.2020**
+This week we proceeded with other diagrams and also recheck the previous ones. 
+My task was in collaboration with Xhoana to prepare the Data Flow Diagrams and ER Diagrams. Did a research and use the 2 textbooks of the course and other material to create a accurate idea about the diagrams. Xhoana and I met regularly in order to collaborate and finish un time the diagrams. I used the erdplus in order to create the ERD. I made sure the meeging report was ready and the tasks of each member were accomplished.
 **WEEK 8 - 13.05.2020**
 The work of this week consisted on building the behavioral diagrams of the system. I discussed the task assignment with other team members and set a deadline for the task to he finished in order to review it all together.
  My task was in collaboration with Xhoana to prepare the Sequence and Collaboration Diagrams. Did a research and use the lecture and other material to create a accurate idea about the diagrams. We firstly finished the Sequence Diagrams and after that did the Collaboration Diagrams. We did some drafts on DFD but did not upload any document as they have to be further analysed. I also corrected the use case diagrams and reupload them on github. 
