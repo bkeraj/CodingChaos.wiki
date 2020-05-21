@@ -1,3 +1,5 @@
+**Week 8 (May 20, 2020)** This week, me, Inejda and Tomi have worked on the state diagram charts, we did new ones and deleted the previous ones.
+
 **Week 8 (May 13, 2020)** During this week I was working on the state chart diagrams as I was assigned, specifically on the Patient and Receptionist users.
 
 **Week 7 (May 6, 2020)** This week I have worked on use cases extended and diagrams related to user Patient as I was assigned.
