@@ -1,6 +1,12 @@
 ** Xhoana Hajdari**
 
 ## Week 9(May 20,2020)
+* I worked on class diagrams of the system.
+* I rechecked and added the needed levels on Data Flow Diagrams.
+* I and Blirona controlled the requirement document and made the necessary modifications.
+* I Recorded and edited the meeting report and the weekly wiki on github.
+
+## Week 9(May 20,2020)
 * I and Blirona worked together on data flow diagrams.
 * We also created the ER Diagram of our system together.
 * I draw the data flow diagrams using draw.io program and uploaded them on github.
