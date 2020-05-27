@@ -1,5 +1,5 @@
 **Week 9 (20 May, 2020)**
-This week, me, Tea and Tomi have worked on the state diagram charts, we did new ones and deleted the previous ones.
+This week I have worked on the state diagram charts, did new ones and deleted the previous ones.
 
 **Week 8 (13 May, 2020)**
 This week I have worked on the state chart diagrams as I was assigned, specifically on the Admin and Dentist users.
