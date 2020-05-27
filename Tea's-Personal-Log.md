@@ -1,4 +1,4 @@
-**Week 8 (May 20, 2020)** This week, me, Inejda and Tomi have worked on the state diagram charts, we did new ones and deleted the previous ones.
+**Week 9 (May 20, 2020)** This week, me, Inejda and Tomi have worked on the state diagram charts, we did new ones and deleted the previous ones.
 
 **Week 8 (May 13, 2020)** During this week I was working on the state chart diagrams as I was assigned, specifically on the Patient and Receptionist users.
 
