@@ -1,4 +1,11 @@
 Welcome to the Project wiki!
+
+**Week 10(May 27,2020)**
+1. We reviewed and improved the ERD and DFD.
+2. We rechecked and made necessary modifications on State diagrams.
+3. Worked on DB Schema and Class diagrams.
+4. We controlled and corrected the requirement document to finalise it. 
+
 **Week 9(May 20,2020)**
 1. We worked on ERD and DFD.
 2. We rechecked Activity and State diagrams.
