@@ -1,5 +1,5 @@
 **Week 10 (May 27, 2020)**
-
+This week we went through the diagrams that we had done previously and corrected any mistakes noticed.
 
 **Week 9 (May 20, 2020)**
 This week I have worked on the state diagram charts, did new ones and deleted the previous ones.
