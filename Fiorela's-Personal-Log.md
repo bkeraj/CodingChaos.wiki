@@ -1,4 +1,7 @@
-**Week  - May 20, 2020**
+**Week 10  - May 27, 2020**
+This week we made a review of every work we had accomplished, hence i rechecked my work up to now. I also built the database schema based on the Entity Relationship Diagram we had prepared earlier. All the tables with their attributes and relationships are now ready for are software. 
+
+**Week 9  - May 20, 2020**
 As every week we had our meeting where we decided on what we would be doing this week. I finished with Activity diagrams and worked on Component and Deployment diagrams. I searched and decided on what technology we would use in our Webapp. I found materializeCss and Datatable.net and QGIS Geocoding Plugins which as an open source will make our work easier.
 
 **Week 8 - May 13, 2020**
