@@ -1,8 +1,10 @@
 27-05-2020
 * Gave the final hand to the State diagrams,connected to action diagrams editing any mismatch and tried to be as minimalist.
+
 20-05-2020
 * Worked on the state diagrams and edited the previous work done.
 * Codified the use cases.
+
 13-05-2020
 * Did the economists state diagram.
 
