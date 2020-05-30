@@ -21,5 +21,5 @@ It stands for 'Structured Query Language' and SQL lets us access and manipulate 
 During the second week we used to get known with gitHub page and we discussed about the roles for each member and everyone had his job with specific contribution he had to give in this project. I was responsible about the role as editor and I checked some websites of dental clinics to have an idea. https://www.youtube.com/watch?v=mAbUy_yCZ4k  https://www.youtube.com/watch?v=DJP9YEdV3jY
 
 **Week 1 (March 25, 2020)**
-In the first week we created the group and chose the team captain. We discussed and shared different ideas for the business that we are going to choose. Finally we came out with the idea of a dental clinic which I was pro and it is a service provider that covers all our requirements that we are using about the app that we are planning to build.
+In the first week we created the group and choose the team captain. We discussed and shared different ideas for the business that we are going to choose. Finally we came out with the idea of a dental clinic which I was pro and it is a service provider that covers all our requirements that we are using about the app that we are planning to build.
 
