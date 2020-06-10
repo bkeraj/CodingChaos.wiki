@@ -1,5 +1,13 @@
 ** Xhoana Hajdari**
 
+## Week 10(June 10,2020)
+* Finalised the diagrams
+* Researched on technologies to be used in the implementation.
+
+## Week 10(June 3,2020)
+* I rechecked the class diagrams.
+* Suggested ideas on implementation of the system.
+
 ## Week 10(May 27,2020)
 * I worked on class diagrams of the system.
 * I rechecked and added the needed levels on Data Flow Diagrams.
