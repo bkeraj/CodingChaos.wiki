@@ -1,4 +1,19 @@
-Welcome to the Project wiki!
+* * * Coding Chaos Wiki
+***
+E-DENT
+
+**Week 12(June 10,2020)**
+1. Discussed and suggested ideas on the implementation of the system.
+2. Further researches on the technologies that we are going to use: php, CSS, Ajax and mySQLi.
+3. Worked on the back end part of the implementation. 
+4. Divided jobs for the members in order to work on back-end, front-end and database implementation.
+
+**Week 11(June 3,2020)**
+1. We finalised the remaining structural diagrams.
+2. We rechecked and made necessary improvement on object and class diagrams.
+3. Discussed about what we have accomplished till now and the tasks accomplished by 
+each member of the team.
+4. Discussed about technologies that will be used in the implementation part.
 
 **Week 10(May 27,2020)**
 1. We reviewed and improved the ERD and DFD.
