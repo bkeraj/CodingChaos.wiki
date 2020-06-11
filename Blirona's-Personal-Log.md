@@ -1,7 +1,7 @@
-**WEEK 12 - 20.05.2020**
+**WEEK 12 - 10.06.2020**
 This we about the last diagram not yet finished, object diagrams. I rechecked for technologies and platforms that we are going to use for implementation.
 
-**WEEK 11 - 20.05.2020**
+**WEEK 11 - 03.06.2020**
 This week we prepared the document for submission with the necessary diagrams and other components. I worked on final version of collaboration and sequential diagrams with Xhoana. Also joined the diagrams and every task in a single document which i sent it time. I evaluated each members contribution until know and described my job regarding the project, in a personal submission document.
 
 **WEEK 9 - 20.05.2020**
