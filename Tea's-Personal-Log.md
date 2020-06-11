@@ -1,5 +1,9 @@
-**Week 10 (May 27, 2020)** This week we checked the diagrams and fix some of them as professor said.
+**Week 12 (June 10, 2020)** This week I was working on the Object Diagram as I was assigned.
 
+**Week 11 (June 3, 2020)** This week we discussed in general about the work we had done and we didn't assign any tasks because of the midterm week.
+
+
+**Week 10 (May 27, 2020)** This week we checked the diagrams and fix some of them as professor said.
 
 **Week 9 (May 20, 2020)** This week, me, Inejda and Tomi have worked on the state diagram charts, we did new ones and deleted the previous ones.
 
