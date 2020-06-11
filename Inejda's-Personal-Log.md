@@ -1,3 +1,9 @@
+**Week 12 (June 10, 2020)**
+This week I worked on the Object Diagram as I was assigned.
+
+**Week 11 (June 3, 2020)**
+This week we just discussed in general about the work we had done and we didn't assign any tasks because of the busy midterm week.
+
 **Week 10 (May 27, 2020)**
 This week we went through the diagrams that we had done previously and corrected any mistakes noticed.
 
