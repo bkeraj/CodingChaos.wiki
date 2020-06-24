@@ -1,3 +1,6 @@
+**Week 13 & 14 (June 17 & 22, 2020)**
+These last two weeks we have been working on the system implementation, php code, Gantt Chart, task distribution chart and network analysis.
+
 **Week 12 (June 10, 2020)**
 This week I worked on the Object Diagram as I was assigned.
 
