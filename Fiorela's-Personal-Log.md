@@ -1,3 +1,9 @@
+**Week 12  - June 10, 2020**
+During the week I rechecked my work and made some final changes. I also started to work on the implementation part of the software by starting to build up some code sections.
+
+**Week 11  - June 3, 2020**
+For this week I prepared the Personal Submission document where I explained my job during the whole period of the project. I evaluated my team members as well as a task of the document. I also provided the needed information for the final submission document of all our team.
+
 **Week 10  - May 27, 2020**
 This week we made a review of every work we had accomplished, hence i rechecked my work up to now. I also built the database schema based on the Entity Relationship Diagram we had prepared earlier. All the tables with their attributes and relationships are now ready for are software. 
 
