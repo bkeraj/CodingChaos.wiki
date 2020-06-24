@@ -2,6 +2,11 @@
 ***
 E-DENT
 
+**Week 13&14(June 17 & 22,2020)**
+1. Continued the work with php code.
+2. Started working with Gantt Chart.
+3. Started working with the task distribution chart and network analysis.
+
 **Week 12(June 10,2020)**
 1. Discussed and suggested ideas on the implementation of the system.
 2. Further researches on the technologies that we are going to use: php, CSS, Ajax and mySQLi.
